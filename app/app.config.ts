@@ -25,6 +25,11 @@ export default defineAppConfig({
     },
   },
   github: false,
+  // Business API, Chat assistants and Games as tabs in the header; the
+  // sidebar shows the open tab's sub-categories.
+  navigation: {
+    sub: 'header',
+  },
   toc: {
     title: 'On this page',
   },

@@ -1,6 +1,11 @@
+<script setup lang="ts">
+const { subNavigationMode } = useSubNavigation()
+</script>
+
 <template>
   <UHeader
     class="xara-docs-header"
+    :class="{ 'flex flex-col': subNavigationMode === 'header' }"
     title="Documentation navigation"
     :menu="{ title: 'Documentation navigation', description: 'Browse Xara API guides and reference pages.' }"
     :toggle="{ class: 'size-11 justify-center' }"
@@ -25,6 +30,10 @@
           </template>
         </ClientOnly>
       </div>
+    </template>
+
+    <template v-if="subNavigationMode === 'header'" #bottom>
+      <AppHeaderBottom />
     </template>
 
     <template #body>

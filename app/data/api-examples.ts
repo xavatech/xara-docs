@@ -22,7 +22,7 @@ export type ApiExample = {
 const baseUrl = 'https://graph.usexara.ai/rest'
 
 export const apiExamples: Record<string, ApiExample> = {
-  '/getting-started/quickstart': {
+  '/business-api/getting-started/quickstart': {
     eyebrow: 'Step 2 · Request payment',
     method: 'POST',
     path: '/Payment/initiateInvoice',
@@ -83,7 +83,7 @@ const invoice = await response.json()`,
       },
     ],
   },
-  '/getting-started/authentication': {
+  '/business-api/getting-started/authentication': {
     eyebrow: 'Authenticated request',
     method: 'GET',
     path: '/CatalogItem/getAll?type=product',
@@ -146,7 +146,7 @@ $response = $client->get(
       },
     ],
   },
-  '/api-reference/products': {
+  '/business-api/api-reference/products': {
     eyebrow: 'Products',
     method: 'POST',
     path: '/CatalogItem/create',
@@ -216,7 +216,7 @@ $response = $client->get(
       },
     ],
   },
-  '/api-reference/tickets': {
+  '/business-api/api-reference/tickets': {
     eyebrow: 'Tickets',
     method: 'POST',
     path: '/Ticket/createBusinessTicket',
@@ -341,7 +341,7 @@ $response = $client->get(
       },
     ],
   },
-  '/api-reference/invoices': {
+  '/business-api/api-reference/invoices': {
     eyebrow: 'Invoices',
     method: 'POST',
     path: '/Payment/initiateInvoice',
@@ -440,7 +440,7 @@ $response = $client->post(
       },
     ],
   },
-  '/webhooks/payment-webhooks': {
+  '/business-api/webhooks/payment-webhooks': {
     eyebrow: 'Incoming webhook',
     method: 'WEBHOOK',
     path: 'invoice.paid',
