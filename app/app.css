@@ -246,6 +246,13 @@ h3 {
   border-color: #294238;
 }
 
+/* Messages captured from the iPhone app at 3x: shown at the phone's own
+   width (402pt), so they look the size they are on a customer's screen. */
+.prose img[src^='/images/docs/messages/'] {
+  width: 402px;
+  max-width: 100%;
+}
+
 .prose a:not([class]) {
   color: #0b9c5e;
 }
