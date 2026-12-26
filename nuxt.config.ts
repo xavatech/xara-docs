@@ -44,6 +44,11 @@ export default defineNuxtConfig({
       ],
     },
   },
+  // Each pm2 process loads its own copy. Sharing one file, they fill it at the
+  // same time after a deploy, and pages that hit a lock stay missing (404).
+  content: {
+    database: { type: 'sqlite', filename: ':memory:' },
+  },
   site: {
     name: 'Xara API',
   },
