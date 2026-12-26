@@ -216,7 +216,7 @@ The result is always in `data`. A failure has a `4xx` HTTP status, the same as t
 
 | WhatsApp send | Xara |
 | --- | --- |
-| `type: "text"`, `text.body` | `ChatAssistant/reply` with `phone_number` and `text`; `type` defaults to `text`. Formatting (`*bold*`, `_italic_`, `~strike~`, `` `code` ``, `- ` bullets) is the same. Any reply's `text`, with buttons, a list or as a caption too, is up to 4,000 characters, counted as UTF-16 units (WhatsApp allows 4,096). Split longer text at a paragraph, then a line, then a space, never inside an emoji. Put `reply_to` on the first part, and buttons, a list or media on the last. |
+| `type: "text"`, `text.body` | `ChatAssistant/reply` with `phone_number` and `text`; `type` defaults to `text`. Formatting (`*bold*`, `_italic_`, `~strike~`, `` `code` ``, `- ` bullets) is the same, and a tap on `` `code` `` copies it. Any reply's `text`, with buttons, a list or as a caption too, is up to 4,000 characters, counted as UTF-16 units (WhatsApp allows 4,096). Split longer text at a paragraph, then a line, then a space, never inside an emoji. Put `reply_to` on the first part, and buttons, a list or media on the last. |
 | `context.message_id` | `reply_to` |
 | `interactive.type: "button"` | `reply` with `text` and `buttons: [{ id, title }]`, from `action.buttons[].reply`. Same limits: 1 to 3 buttons, titles up to 20 characters, ids up to 256. |
 | `interactive.type: "list"` | `reply` with `text` and `list: { button, sections: [{ title, rows: [{ id, title, description }] }] }`. Same limits: up to 10 rows in all; `button` up to 20 characters; row titles up to 24 and descriptions up to 72; a section `title` when there is more than one. |
