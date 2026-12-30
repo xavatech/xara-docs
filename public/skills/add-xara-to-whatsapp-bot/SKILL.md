@@ -272,8 +272,8 @@ A WhatsApp Flow becomes a Xara form. The customer fills it in on a sheet in the 
 
 | WhatsApp Flows | Xara forms |
 | --- | --- |
-| A Flow built in Meta's builder and sent by `flow_id` | A form the user saves in the business dashboard (Chat Assistants, Forms), sent with `ChatAssistant/sendForm` and `form_id`. Xara reviews it before customers can get it. |
-| Flow JSON kept in the code | An inline `form` in `ChatAssistant/sendForm`. Inline forms only reach the business's own account and its testers. For customers, give the user the definition to save in the dashboard. |
+| A Flow built in Meta's builder and sent by `flow_id` | A form the user saves in the business dashboard (Chat Assistants, Forms), sent with `ChatAssistant/sendForm` and `form_id`. |
+| Flow JSON kept in the code | An inline `form` in `ChatAssistant/sendForm`. |
 | `TextInput` (text, email, phone, number) | `text`, `email`, `phone`, `number` |
 | `TextInput` with `input-type: "password"` or `"passcode"` | `text` with `secret: true`: hidden as it's typed, sent to the webhook, and never saved by Xara |
 | `TextArea` | `textarea` |
@@ -359,7 +359,7 @@ Before building one, fetch its page.
   3. Copy the assistant's ref and webhook secret into the settings, then select **Test webhook**.
   4. Add up to 5 testers by phone number, or chat with the assistant from the business's own Xara account. Xara reviews the assistant before customers can find it.
 - Every TODO placeholder, especially template and Content template wording.
-- Any forms to save in the dashboard for review.
+- Any forms to save in the dashboard.
 - What was flagged:
   - sends that stay WhatsApp-only
   - documents sent as links
